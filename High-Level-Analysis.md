@@ -20,7 +20,7 @@ The administrator has visibility over the feedback and reports users provide. If
 * As a user, I would want to see business logos
 * As a user, I want to be able to suggest new meeting places that aren't currently listed 
 
-Sign up / Create Profile
+## Sign up / Create Profile
 * As a user, I want to create an account through providing an email and login password
 * As a user, I want to log in to my account using the email and password I registered with
 * As a user, I want to verify my account through the email I provided
