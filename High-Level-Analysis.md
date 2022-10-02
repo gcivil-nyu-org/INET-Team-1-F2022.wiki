@@ -10,7 +10,7 @@ Our application focuses on a single generic user persona. The user is an adult l
 The administrator has visibility over the feedback and reports users provide. If the nature of the feedback necessitates (e.g. no-show, inappropriate behavior), then the admin has the ability to reprimand, suspend, or even remove the concerned user from the platform. 
 
 
-##  Epics
+# Epics
 
 ## List of NYC Meeting Options
 * As a user, I want an up-to-date list of bars / restaurants / cafes along with: opening times, location
