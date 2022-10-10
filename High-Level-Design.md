@@ -8,11 +8,11 @@
 
 # Set Up User Profile
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795414-11584be7-f824-45c0-9469-af527e1d7349.png">
+<img width="644" alt="image" src="https://user-images.githubusercontent.com/31884031/194796697-50a8919e-edb9-44ed-98ce-df38e05f23b2.png">
 
 # Browse eligible profiles 
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795442-de4086e9-35f3-46a5-aba8-c09aef100487.png">
+<img width="656" alt="image" src="https://user-images.githubusercontent.com/31884031/194796872-26ff85d9-942e-4be7-8de5-774739a942d2.png">
 
 # Like Interested Users 
 
