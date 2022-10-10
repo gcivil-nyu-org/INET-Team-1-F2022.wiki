@@ -8,15 +8,15 @@
 
 # Set Up User Profile
 
-<img width="845" alt="image"src="https://user-images.githubusercontent.com/31884031/194795414-11584be7-f824-45c0-9469-af527e1d7349.png">
+<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795414-11584be7-f824-45c0-9469-af527e1d7349.png">
 
 # Browse eligible profiles 
 
-<img width="845" alt="image"src="https://user-images.githubusercontent.com/31884031/194795442-de4086e9-35f3-46a5-aba8-c09aef100487.png">
+<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795442-de4086e9-35f3-46a5-aba8-c09aef100487.png">
 
 # Like Interested Users 
 
-<img width="845" alt="image"src="https://user-images.githubusercontent.com/31884031/194795482-36e1de92-63da-4eb3-91cb-e208d4ba5998.png">
+<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795482-36e1de92-63da-4eb3-91cb-e208d4ba5998.png">
 
 # View Users Interested in You
 
@@ -24,7 +24,7 @@
 
 # Match with Interested Users
 
-<img width="845" alt="image"src="https://user-images.githubusercontent.com/31884031/194795547-d045f8e7-e162-40ae-9ae1-9181888b1703.png">
+<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795547-d045f8e7-e162-40ae-9ae1-9181888b1703.png">
 
 # Remove Inappropriate Users
 
@@ -32,7 +32,7 @@
 
 # Report other Users 
 
-<img width="845" alt="image"src="https://user-images.githubusercontent.com/31884031/194795635-620d8de9-18d4-4148-a541-ccce23062d95.png">
+<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795635-620d8de9-18d4-4148-a541-ccce23062d95.png">
 
 # Review feedback/Reports
 
