@@ -16,24 +16,23 @@
 
 # Like Interested Users 
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795482-36e1de92-63da-4eb3-91cb-e208d4ba5998.png">
+<img width="632" alt="image" src="https://user-images.githubusercontent.com/31884031/194797013-44b4ba47-58aa-44c7-8fd1-fc5e5ce96ffc.png">
 
 # View Users Interested in You
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795523-93e8015e-beb9-47b5-849b-9b60991fbd8e.png">
+<img width="656" alt="image" src="https://user-images.githubusercontent.com/31884031/194797505-2cd6f268-8fea-46f2-8f2c-63a07ed19d37.png">
 
 # Match with Interested Users
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795547-d045f8e7-e162-40ae-9ae1-9181888b1703.png">
-
+<img width="655" alt="image" src="https://user-images.githubusercontent.com/31884031/194797444-18d61a36-b296-4189-ac68-e573adaa97f9.png">
 # Remove Inappropriate Users
 
 <img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795570-1163f9bc-bebc-408b-8ec5-008af1af0a52.png">
 
 # Report other Users 
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795635-620d8de9-18d4-4148-a541-ccce23062d95.png">
+<img width="656" alt="image" src="https://user-images.githubusercontent.com/31884031/194797334-6bd48dad-d414-4207-964c-bc4ea0bfbe0e.png">
 
 # Review feedback/Reports
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795664-fb74ea9a-97c8-42c2-80ed-c80a6e6400d9.png">
+<img width="649" alt="image" src="https://user-images.githubusercontent.com/31884031/194797403-e0b6ec51-04e7-42e4-880f-3ee4bb227e5f.png">
