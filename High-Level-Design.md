@@ -28,7 +28,7 @@
 
 # Remove Inappropriate Users
 
-<img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795570-1163f9bc-bebc-408b-8ec5-008af1af0a52.png">
+<img width="969" alt="image" src="https://user-images.githubusercontent.com/31884031/194797768-d1d74b08-828a-4f65-b434-abe2c6def971.png">
 
 # Report other Users 
 
