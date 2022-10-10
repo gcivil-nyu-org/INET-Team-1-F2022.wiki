@@ -1,4 +1,4 @@
-# Sign up and Registration 
+[High Level Design](https://lucid.app/lucidchart/32ffd771-97c9-4f4e-9101-cd38ccf35af2/edit?viewport_loc=-498%2C494%2C4736%2C2400%2C0_0&invitationId=inv_9e909eed-38f1-4813-aea2-72379c8defde#)# Sign up and Registration 
 
 <img width="845" alt="image" src="https://user-images.githubusercontent.com/31884031/194795222-27346b8f-2290-4e9e-bc88-0c98c5a0e1fc.png">
 
